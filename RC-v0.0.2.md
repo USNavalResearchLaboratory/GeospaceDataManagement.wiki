@@ -1,0 +1,1 @@
+This alpha-release of GeospaceDataManagement introduces the optional installation of Instruments to support space weather data handling and fixes bugs in the first release that prevented functionality of the base package.  This release is suitable for scientific use.
